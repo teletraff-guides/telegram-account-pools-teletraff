@@ -1,8 +1,8 @@
-# Пулы Telegram-аккаунтов в TeleGain
+# Пулы Telegram-аккаунтов в TeleTraff
 
 Пул — сохранённая группа аккаунтов, которую можно выбирать в задачах целиком, не пересобирая выборку каждый раз.
 
-**[Полное руководство →](https://telegain-guides.github.io/modules/account-pools/)**  ·  **[Официальная страница модуля →](https://telegain.net/ru/modules/account-pools)**
+**[Полное руководство →](https://teletraff-guides.github.io/modules/account-pools/)**  ·  **[Официальная страница модуля →](https://teletraff.com/ru/modules/account-pools)**
 
 ---
 
@@ -40,18 +40,18 @@
 
 ## Связанные модули
 
-- [Менеджер аккаунтов](https://github.com/telegain-guides/telegram-account-manager-telegain)
-- [Прокси-центр](https://github.com/telegain-guides/telegram-proxy-manager-telegain)
-- [Прогрев аккаунтов](https://github.com/telegain-guides/telegram-account-warmup-telegain)
+- [Менеджер аккаунтов](https://github.com/teletraff-guides/telegram-account-manager-teletraff)
+- [Прокси-центр](https://github.com/teletraff-guides/telegram-proxy-manager-teletraff)
+- [Прогрев аккаунтов](https://github.com/teletraff-guides/telegram-account-warmup-teletraff)
 
 ## Документация
 
-- [Полное руководство по модулю](https://telegain-guides.github.io/modules/account-pools/)
-- [Каталог всех модулей](https://telegain-guides.github.io/modules/)
-- [Диагностика запусков](https://telegain-guides.github.io/troubleshooting/)
-- [Ответственное использование](https://telegain-guides.github.io/responsible-use/)
+- [Полное руководство по модулю](https://teletraff-guides.github.io/modules/account-pools/)
+- [Каталог всех модулей](https://teletraff-guides.github.io/modules/)
+- [Диагностика запусков](https://teletraff-guides.github.io/troubleshooting/)
+- [Ответственное использование](https://teletraff-guides.github.io/responsible-use/)
 
 ---
 
-TeleGain — независимый сервис. Он не принадлежит Telegram, не аффилирован с Telegram FZ-LLC
+TeleTraff (ТелеТрафф) — независимый сервис. Он не принадлежит Telegram, не аффилирован с Telegram FZ-LLC
 и не является официальным продуктом мессенджера. Telegram — товарный знак своего правообладателя.

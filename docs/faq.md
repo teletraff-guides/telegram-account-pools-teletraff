@@ -9,4 +9,4 @@
 **Что если аккаунт ограничен?**  
 Он останется в составе, но в работу не пойдёт.
 
-Остальные вопросы — в [общем FAQ](https://telegain-guides.github.io/faq/) и [полном руководстве](https://telegain-guides.github.io/modules/account-pools/).
+Остальные вопросы — в [общем FAQ](https://teletraff-guides.github.io/faq/) и [полном руководстве](https://teletraff-guides.github.io/modules/account-pools/).

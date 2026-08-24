@@ -1,6 +1,6 @@
 # Диагностика: Пулы Telegram-аккаунтов
 
-Ситуации, с которыми чаще всего обращаются по этому модулю. Общая диагностика запусков — в [документации](https://telegain-guides.github.io/troubleshooting/).
+Ситуации, с которыми чаще всего обращаются по этому модулю. Общая диагностика запусков — в [документации](https://teletraff-guides.github.io/troubleshooting/).
 
 ## Часть пула не идёт в задачу
 
@@ -10,4 +10,4 @@
 
 В пуле нет резерва на замену выбывших.
 
-Подробный разбор шагов — в [полном руководстве](https://telegain-guides.github.io/modules/account-pools/).
+Подробный разбор шагов — в [полном руководстве](https://teletraff-guides.github.io/modules/account-pools/).
